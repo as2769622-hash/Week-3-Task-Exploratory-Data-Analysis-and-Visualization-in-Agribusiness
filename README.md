@@ -1,0 +1,2 @@
+# Week-3-Task-Exploratory-Data-Analysis-and-Visualization-in-Agribusiness
+, with a applications of Excel, Google Sheets, dictionary, and a dashboard design blueprint. The findings help demonstrate how data analysis can identify patterns, financial risks, and relationships between agricultural variables. The main results are simulated for learning purposes and should not be treated as official agricultural statistics.
